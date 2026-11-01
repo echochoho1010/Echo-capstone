@@ -1,0 +1,356 @@
+{
+  "sessionId": "optimiser_1792070426_mwl814",
+  "sessionName": "new fill rate east coast optimisation",
+  "optimisationId": "optimisation_1792070435_7",
+  "method": "alns_v1",
+  "seed": 12345,
+  "status": "completed",
+  "objectiveContract": {
+    "cost_weight": 0.5,
+    "service_weight": 0.5,
+    "transit_target_minutes": 1440,
+    "transit_weight_in_service": 0.25,
+    "goals": [
+      {
+        "metric": "cost_per_package",
+        "direction": "minimize",
+        "weight": 1.0,
+        "target": null,
+        "limit": null
+      },
+      {
+        "metric": "fulfillment_rate",
+        "direction": "maximize",
+        "weight": 0.0,
+        "target": null,
+        "limit": 0.96
+      },
+      {
+        "metric": "adhoc_rate",
+        "direction": "minimize",
+        "weight": 0.2,
+        "target": null,
+        "limit": null
+      }
+    ]
+  },
+  "baselineObjective": 10.6451,
+  "baselineScorecard": {
+    "cost_index": 0.6675,
+    "service_score": 0.9158,
+    "total_cost": 1168100.68,
+    "transport_cost": 425390.66,
+    "touch_cost": 742710.02,
+    "cost_per_package": 0.6675,
+    "linehaul_cost_per_package": 0.2431,
+    "handling_cost_per_package": 0.4244,
+    "total_miles": 265827.7,
+    "trailers": 995,
+    "adhoc_trailers": 0,
+    "adhoc_share": 0.0,
+    "packages_routed": 1749904,
+    "drops": 0,
+    "drop_rate": 0.0,
+    "delivery_score": 1.0,
+    "on_time_rate": 0.6632,
+    "on_time_fulfillment": 0.6632,
+    "avg_transit_minutes": 2311.5,
+    "mean_water_fill": 0.6524,
+    "mean_effective_fill": 0.8392,
+    "holds": 598,
+    "hops_per_package": 2.8603,
+    "packages_delivered": 1749904,
+    "cpt_trailers": 644,
+    "side_lane_flags": 0,
+    "dock_util_peak_pct": 21.6,
+    "dock_over_constrained": false,
+    "slow_legs": 0,
+    "mean_target_fill": 1.0037,
+    "_runtimeSeconds": 4.7
+  },
+  "bestIteration": 207,
+  "bestObjective": 10.1962,
+  "feasible": false,
+  "constraintViolations": [
+    {
+      "metric": "fulfillment_rate",
+      "kind": "goal_limit",
+      "direction": "at_least",
+      "threshold": 0.96,
+      "actual": 0.6766,
+      "severity": 0.29520833333333335
+    }
+  ],
+  "plan": {
+    "routes.od_paths.NJSC->BOSN": [
+      "NJSC",
+      "BOSN"
+    ],
+    "routes.od_paths.CBSC->PITT": [
+      "CBSC",
+      "PITT"
+    ],
+    "routes.od_paths.HASC->PHLA": [
+      "HASC",
+      "PHLA"
+    ],
+    "routes.lanes.CBSC->RICH.enabled": true,
+    "routes.lanes.CBSC->ATLS.enabled": true,
+    "policy.lane_overrides.CBSC->ATLS.enabled": false,
+    "policy.lane_overrides.CBSC->RICH.enabled": false,
+    "policy.lane_overrides.CLTC->RICH.enabled": false
+  },
+  "scorecard": {
+    "cost_index": 0.6474,
+    "service_score": 0.9192,
+    "total_cost": 1132897.2,
+    "transport_cost": 412109.58,
+    "touch_cost": 720787.62,
+    "cost_per_package": 0.6474,
+    "linehaul_cost_per_package": 0.2355,
+    "handling_cost_per_package": 0.4119,
+    "packages_delivered": 1749904,
+    "total_miles": 258544.5,
+    "trailers": 977,
+    "adhoc_trailers": 0,
+    "adhoc_share": 0.0,
+    "cpt_trailers": 672,
+    "packages_routed": 1749904,
+    "drops": 0,
+    "drop_rate": 0.0,
+    "side_lane_flags": 0,
+    "dock_util_peak_pct": 21.6,
+    "dock_over_constrained": false,
+    "delivery_score": 1.0,
+    "on_time_rate": 0.6766,
+    "on_time_fulfillment": 0.6766,
+    "avg_transit_minutes": 2246.1,
+    "slow_legs": 0,
+    "mean_water_fill": 0.6429,
+    "mean_target_fill": 0.989,
+    "_runtimeSeconds": 9.2
+  },
+  "savings": {
+    "baselineCost": 1168100.68,
+    "bestCost": 1132897.2,
+    "savings": 35203.47999999998,
+    "savingsPct": 0.03013736795359111,
+    "linehaulSavings": 13281.08,
+    "touchSavings": 21922.4,
+    "baselineCostPerPackage": 0.6675,
+    "bestCostPerPackage": 0.6474,
+    "costPerPackageSavings": 0.020100000000000007,
+    "baselineFulfillment": 0.6632,
+    "bestFulfillment": 0.6766,
+    "baselineAdhocShare": 0.0,
+    "bestAdhocShare": 0.0,
+    "service": {
+      "lateCostPerPackage": 12.0,
+      "dropCostPerPackage": 60.0,
+      "baseline": {
+        "dropped": 0,
+        "late": 589368,
+        "missed": 589368,
+        "cost": 7072412.01
+      },
+      "best": {
+        "dropped": 0,
+        "late": 565919,
+        "missed": 565919,
+        "cost": 6791027.44
+      },
+      "missedDelta": -23449,
+      "costDelta": -281384.57
+    },
+    "newLanes": {
+      "count": 3,
+      "packages": 119936,
+      "trailers": 42,
+      "lanes": [
+        {
+          "origin": "NJSC",
+          "destination": "BOSN",
+          "packages": 44923,
+          "trailers": 14,
+          "cost": 7354.48
+        },
+        {
+          "origin": "HASC",
+          "destination": "PHLA",
+          "packages": 43315,
+          "trailers": 14,
+          "cost": 3674.16
+        },
+        {
+          "origin": "CBSC",
+          "destination": "PITT",
+          "packages": 31698,
+          "trailers": 14,
+          "cost": 5345.62
+        }
+      ]
+    },
+    "touches": {
+      "baselineHopsPerPackage": 2.8603,
+      "bestHopsPerPackage": null,
+      "hopsPerPackageDelta": null,
+      "touchesSaved": null
+    }
+  },
+  "seedValidation": {
+    "seedCount": 5,
+    "perSeed": [
+      {
+        "seed": 42,
+        "baseline": {
+          "cost_per_package": 0.6675,
+          "adhoc_rate": 0.0,
+          "fulfillment_rate": 0.6632,
+          "delivery_rate": 1.0,
+          "on_time_rate": 0.6632,
+          "trailer_fill": 0.6524,
+          "total_cost": 1168100.68,
+          "avg_transit_minutes": 2311.5
+        },
+        "best": {
+          "cost_per_package": 0.6474,
+          "adhoc_rate": 0.0,
+          "fulfillment_rate": 0.6766,
+          "delivery_rate": 1.0,
+          "on_time_rate": 0.6766,
+          "trailer_fill": 0.6429,
+          "total_cost": 1132897.2,
+          "avg_transit_minutes": 2246.1
+        },
+        "savings": 35203.48,
+        "objective": 10.1962,
+        "baselineObjective": 10.6451,
+        "objectiveImprovement": 0.4489
+      },
+      {
+        "seed": 43,
+        "baseline": {
+          "cost_per_package": 0.6667,
+          "adhoc_rate": 0.0,
+          "fulfillment_rate": 0.6548,
+          "delivery_rate": 1.0,
+          "on_time_rate": 0.6548,
+          "trailer_fill": 0.6519,
+          "total_cost": 1166857.47,
+          "avg_transit_minutes": 2335.1
+        },
+        "best": {
+          "cost_per_package": 0.6483,
+          "adhoc_rate": 0.0,
+          "fulfillment_rate": 0.6783,
+          "delivery_rate": 1.0,
+          "on_time_rate": 0.6783,
+          "trailer_fill": 0.6433,
+          "total_cost": 1134698.12,
+          "avg_transit_minutes": 2244.7
+        },
+        "savings": 32159.35,
+        "objective": 10.1427,
+        "baselineObjective": 10.9131,
+        "objectiveImprovement": 0.7704
+      },
+      {
+        "seed": 44,
+        "baseline": {
+          "cost_per_package": 0.6693,
+          "adhoc_rate": 0.0,
+          "fulfillment_rate": 0.6641,
+          "delivery_rate": 1.0,
+          "on_time_rate": 0.6641,
+          "trailer_fill": 0.6506,
+          "total_cost": 1170893.1,
+          "avg_transit_minutes": 2313.5
+        },
+        "best": {
+          "cost_per_package": 0.6484,
+          "adhoc_rate": 0.0,
+          "fulfillment_rate": 0.6748,
+          "delivery_rate": 1.0,
+          "on_time_rate": 0.6748,
+          "trailer_fill": 0.6413,
+          "total_cost": 1134422.27,
+          "avg_transit_minutes": 2253.3
+        },
+        "savings": 36470.83,
+        "objective": 10.2548,
+        "baselineObjective": 10.6181,
+        "objectiveImprovement": 0.3633
+      },
+      {
+        "seed": 45,
+        "baseline": {
+          "cost_per_package": 0.6682,
+          "adhoc_rate": 0.0,
+          "fulfillment_rate": 0.6602,
+          "delivery_rate": 1.0,
+          "on_time_rate": 0.6602,
+          "trailer_fill": 0.6514,
+          "total_cost": 1169570.16,
+          "avg_transit_minutes": 2323.1
+        },
+        "best": {
+          "cost_per_package": 0.6483,
+          "adhoc_rate": 0.0,
+          "fulfillment_rate": 0.67,
+          "delivery_rate": 1.0,
+          "on_time_rate": 0.67,
+          "trailer_fill": 0.6442,
+          "total_cost": 1134688.16,
+          "avg_transit_minutes": 2259.0
+        },
+        "savings": 34882.0,
+        "objective": 10.4083,
+        "baselineObjective": 10.7418,
+        "objectiveImprovement": 0.3335
+      },
+      {
+        "seed": 46,
+        "baseline": {
+          "cost_per_package": 0.6677,
+          "adhoc_rate": 0.0,
+          "fulfillment_rate": 0.6633,
+          "delivery_rate": 1.0,
+          "on_time_rate": 0.6633,
+          "trailer_fill": 0.6512,
+          "total_cost": 1168287.46,
+          "avg_transit_minutes": 2316.3
+        },
+        "best": {
+          "cost_per_package": 0.6492,
+          "adhoc_rate": 0.0,
+          "fulfillment_rate": 0.674,
+          "delivery_rate": 1.0,
+          "on_time_rate": 0.674,
+          "trailer_fill": 0.64,
+          "total_cost": 1135867.02,
+          "avg_transit_minutes": 2252.2
+        },
+        "savings": 32420.44,
+        "objective": 10.2812,
+        "baselineObjective": 10.6421,
+        "objectiveImprovement": 0.3609
+      }
+    ],
+    "savings": {
+      "n": 5,
+      "mean": 34227.22,
+      "stdev": 1867.9,
+      "min": 32159.35,
+      "max": 36470.83,
+      "robust": true
+    },
+    "objective": {
+      "n": 5,
+      "mean": 0.4554,
+      "stdev": 0.181342,
+      "min": 0.3335,
+      "max": 0.7704,
+      "robust": true
+    }
+  }
+}

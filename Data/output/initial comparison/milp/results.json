@@ -1,0 +1,218 @@
+{
+  "runId": "run_1792073421_c653a802",
+  "runDays": 14,
+  "runMetrics": {
+    "slaRate": 0.7842218773144127,
+    "adhocRate": 0.0,
+    "meanFillRate": 0.7020533424635259
+  },
+  "comparison": [
+    {
+      "key": "costPerPackage",
+      "label": "Cost per delivered package",
+      "format": "currency",
+      "historical": 0.6675227212464226,
+      "baseline": 0.648315696175333,
+      "optimised": 0.648315696175333,
+      "baselineChange": -0.019207025071089623,
+      "optimisedChange": 0,
+      "canonical": 1.398916739959939
+    },
+    {
+      "key": "fulfillment",
+      "label": "On-time delivery",
+      "format": "percent",
+      "historical": 0.6631535215646115,
+      "baseline": 0.7842218773144127,
+      "optimised": 0.7842218773144127,
+      "baselineChange": 0.12106835574980124,
+      "optimisedChange": 0,
+      "canonical": 0.934786174931108
+    },
+    {
+      "key": "linehaulPerPackage",
+      "label": "Linehaul per delivered package",
+      "format": "currency",
+      "historical": 0.24309371256937523,
+      "baseline": 0.3007907576644204,
+      "optimised": 0.3007907576644204,
+      "baselineChange": 0.057697045095045196,
+      "optimisedChange": 0,
+      "canonical": 0.738333012675267
+    },
+    {
+      "key": "touchesPerPackage",
+      "label": "Touches per delivered package",
+      "format": "currency",
+      "historical": 0.4244290086770474,
+      "baseline": 0.3475249385109126,
+      "optimised": 0.3475249385109126,
+      "baselineChange": -0.07690407016613482,
+      "optimisedChange": 0,
+      "canonical": 0.6605837272846721
+    },
+    {
+      "key": "trailersPerDay",
+      "label": "Trailers/day",
+      "format": "number",
+      "historical": 71.07142857142857,
+      "baseline": 82.57142857142857,
+      "optimised": 82.57142857142857,
+      "baselineChange": 11.5,
+      "optimisedChange": 0,
+      "canonical": 402.42857142857144
+    },
+    {
+      "key": "linehaulPerDay",
+      "label": "Linehaul $/day",
+      "format": "currency",
+      "historical": 30385.04714285714,
+      "baseline": 37596.78214285714,
+      "optimised": 37596.78214285714,
+      "baselineChange": 7211.735000000001,
+      "optimisedChange": 0,
+      "canonical": 629365.1857142857
+    },
+    {
+      "key": "touchPerDay",
+      "label": "Touch $/day",
+      "format": "currency",
+      "historical": 53050.71571428572,
+      "baseline": 43438.23428571429,
+      "optimised": 43438.23428571429,
+      "baselineChange": -9612.481428571431,
+      "optimisedChange": 0,
+      "canonical": 563090.6285714286
+    },
+    {
+      "key": "totalPerDay",
+      "label": "Total $/day",
+      "format": "currency",
+      "historical": 83435.76285714285,
+      "baseline": 81035.01642857143,
+      "optimised": 81035.01642857143,
+      "baselineChange": -2400.746428571423,
+      "optimisedChange": 0,
+      "canonical": 1192455.8142857144
+    },
+    {
+      "key": "fill",
+      "label": "Average trailer fill (fluid)",
+      "format": "percent",
+      "historical": 0.6524062511459667,
+      "baseline": 0.456334672651534,
+      "optimised": 0.456334672651534,
+      "baselineChange": -0.19607157849443274,
+      "optimisedChange": 0,
+      "canonical": 0.5835526711732996
+    },
+    {
+      "key": "injectedPerDay",
+      "label": "Injected volume/day",
+      "format": "number",
+      "historical": 124993.14285714286,
+      "baseline": 124993.14285714286,
+      "optimised": 124993.14285714286,
+      "baselineChange": 0.0,
+      "optimisedChange": 0,
+      "canonical": 884329.3571428572
+    },
+    {
+      "key": "boxesPerDay",
+      "label": "Delivered boxes/day",
+      "format": "number",
+      "historical": 124993.14285714286,
+      "baseline": 124993.14285714286,
+      "optimised": 124993.14285714286,
+      "baselineChange": 0.0,
+      "optimisedChange": 0,
+      "canonical": 852413.7142857143
+    },
+    {
+      "key": "routingDropsPerDay",
+      "label": "Routing drops/day (no viable path)",
+      "format": "number",
+      "historical": 0.0,
+      "baseline": 0.0,
+      "optimised": 0.0,
+      "baselineChange": 0.0,
+      "optimisedChange": 0,
+      "canonical": 226.42857142857142
+    },
+    {
+      "key": "cppLegUsd",
+      "label": "Cost per leg",
+      "format": "currency",
+      "historical": 0.13318896129150334,
+      "baseline": 0.20857498312284503,
+      "optimised": 0.20857498312284503,
+      "baselineChange": 0.07538602183134169,
+      "optimisedChange": 0,
+      "canonical": 0.5365020739032906
+    },
+    {
+      "key": "cppLinehaulUsd",
+      "label": "Cost per package (linehaul)",
+      "format": "currency",
+      "historical": 0.23954138627033256,
+      "baseline": 0.3056228570252997,
+      "optimised": 0.3056228570252997,
+      "baselineChange": 0.06608147075496712,
+      "optimisedChange": 0,
+      "canonical": 0.7492188947702177
+    },
+    {
+      "key": "cppMiddleMileUsd",
+      "label": "Cost per package (middle-mile)",
+      "format": "currency",
+      "historical": 0.66397039494738,
+      "baseline": 0.6531477955362122,
+      "optimised": 0.6531477955362122,
+      "baselineChange": -0.01082259941116781,
+      "optimisedChange": 0,
+      "canonical": 1.385962008660154
+    },
+    {
+      "key": "physicalTouchesPerPackage",
+      "label": "Physical touches per package",
+      "format": "number",
+      "historical": 1.736751273212702,
+      "baseline": 1.4312688010313708,
+      "optimised": 1.4312688010313708,
+      "baselineChange": -0.3054824721813312,
+      "optimisedChange": 0,
+      "canonical": 1.4302076852265206
+    },
+    {
+      "key": "adhocShare",
+      "label": "Ad-hoc share of trailers",
+      "format": "percent",
+      "historical": 0.0,
+      "baseline": 0.0,
+      "optimised": 0.0,
+      "baselineChange": 0.0,
+      "optimisedChange": 0,
+      "canonical": 0.0
+    },
+    {
+      "key": "bypassVolumeExistingPerDay",
+      "label": "Bypass volume/day (existing lanes)",
+      "format": "number",
+      "historical": 1395.0,
+      "baseline": 847.6428571428571,
+      "optimised": 847.6428571428571,
+      "baselineChange": -547.3571428571429,
+      "optimisedChange": 0
+    },
+    {
+      "key": "bypassVolumeNewPerDay",
+      "label": "Bypass volume/day (new bypass lanes)",
+      "format": "number",
+      "historical": 0.0,
+      "baseline": 39249.142857142855,
+      "optimised": 39249.142857142855,
+      "baselineChange": 39249.142857142855,
+      "optimisedChange": 0
+    }
+  ]
+}

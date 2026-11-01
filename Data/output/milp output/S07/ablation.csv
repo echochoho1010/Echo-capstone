@@ -1,0 +1,4 @@
+configuration,columns,MILP_cost,simulated_delivered,simulated_cost,OTD,certified,seconds
+V1 design layer,6570,126321,19343,65619,13.5%,True,44.6
+without column generation,6446,126321,11877,65535,7.6%,False,9.0
+daily sort aggregate instead of D5,6554,126321,20390,68489,13.5%,True,30.9

@@ -1,0 +1,39 @@
+{
+  "scenario": "S02",
+  "slug": "S02_sunbelt_growth",
+  "notebook": "codebook/v1_lane_design.ipynb",
+  "network": "East Coast Pro",
+  "plan_fill_frac": 0.65,
+  "hard_fill_frac": 0.8,
+  "water_cube_cuft": 4060.0,
+  "plan_cube_cuft": 2639.0,
+  "hard_cube_cuft": 3248.0,
+  "packages_at_fill_target": 6870,
+  "packages_at_hard_cap": 8456,
+  "od_rows": 222,
+  "daily_packages": 143250,
+  "lane_status": {
+    "kept": 45,
+    "added": 31,
+    "dropped": 1
+  },
+  "design": {
+    "design": "V1 lane design",
+    "demand": 143250,
+    "delivered by T": 16357,
+    "in flight at T": 126893,
+    "OTD": "6.2%",
+    "trailers": 81,
+    "mean fill (plan)": "43%",
+    "dock dwell (h)": 348.5,
+    "through pkgs": 0,
+    "truck $": 42474,
+    "sort+xdock $": 41226,
+    "total $": 83700,
+    "max door wait": 0,
+    "max sort backlog": 0,
+    "open lanes": 76,
+    "MILP expects delivered": 96270,
+    "MILP expects $": 144798
+  }
+}

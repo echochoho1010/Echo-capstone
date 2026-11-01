@@ -1,0 +1,11 @@
+key,value,unit,note
+water_cube_cuft,4060,ft3,XTRA Lease 53-ft composite plate swing-door published cubic capacity
+hard_fill_frac,0.80,fraction,Public mixed-freight packing ceiling (good band; 85%+ is excellent)
+plan_fill_frac,0.65,fraction,Mid of the 60-70% mixed dry-freight industry-average band
+early_min_fill,0.60,fraction,Public mixed dry-freight utilization floor
+mean_pkg_cube_cuft,0.384080,ft3,Amazon ALMRRC 2021 volume-weighted OD-day mean
+hard_cube_cuft,3248,ft3,water_cube_cuft * hard_fill_frac
+plan_cube_cuft,2639,ft3,water_cube_cuft * plan_fill_frac
+q60_cube_cuft,1583.4,ft3,early_min_fill * plan_cube_cuft
+hard_pkg,8456,packages,floor(hard_cube_cuft / mean_pkg_cube_cuft)
+q60_pkg,4123,packages,ceil(q60_cube_cuft / mean_pkg_cube_cuft)

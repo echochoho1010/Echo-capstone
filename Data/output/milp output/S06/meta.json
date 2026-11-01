@@ -1,0 +1,38 @@
+{
+  "scenario": "S06",
+  "slug": "S06_ohio_pa_supply_expansion",
+  "notebook": "codebook/v1_lane_design.ipynb",
+  "network": "East Coast Pro",
+  "plan_fill_frac": 0.65,
+  "hard_fill_frac": 0.8,
+  "water_cube_cuft": 4060.0,
+  "plan_cube_cuft": 2639.0,
+  "hard_cube_cuft": 3248.0,
+  "packages_at_fill_target": 6870,
+  "packages_at_hard_cap": 8456,
+  "od_rows": 222,
+  "daily_packages": 129876,
+  "lane_status": {
+    "kept": 46,
+    "added": 36
+  },
+  "design": {
+    "design": "V1 lane design",
+    "demand": 129876,
+    "delivered by T": 23698,
+    "in flight at T": 106178,
+    "OTD": "9.2%",
+    "trailers": 61,
+    "mean fill (plan)": "36%",
+    "dock dwell (h)": 288.7,
+    "through pkgs": 0,
+    "truck $": 26894,
+    "sort+xdock $": 24929,
+    "total $": 51823,
+    "max door wait": 0,
+    "max sort backlog": 0,
+    "open lanes": 82,
+    "MILP expects delivered": 61583,
+    "MILP expects $": 118108
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "sessionId": "experiment_1792073233_gm2w6x",
+  "sessionName": "milp lane design east coast",
+  "runId": "run_1792073421_966efbf0",
+  "networkVersion": {
+    "id": "eastdemo",
+    "label": "East Coast demo",
+    "createdAt": "2026-10-15T07:48:40.542770+00:00",
+    "kind": "rebuild",
+    "personal": false,
+    "staleness": {
+      "status": "unknown"
+    }
+  },
+  "trailerFillCap": 0.65,
+  "trailerMaxCap": 0.8,
+  "newLanes": [
+    "ATLS->CHAR",
+    "BOSC->BRWX",
+    "BOSC->LNIS",
+    "BOSC->NRJY",
+    "BOSC->QUEE",
+    "CBSC->PHLA",
+    "CBSC->PITT",
+    "CLTC->ATNO",
+    "CLTC->ATSO",
+    "CLTC->CINC",
+    "HASC->BKLY",
+    "HASC->BOSN",
+    "HASC->CLEV",
+    "HASC->CNJY",
+    "HASC->LEHI",
+    "HASC->PHLA",
+    "HASC->QUEE",
+    "HASC->RDUH",
+    "HASC->SYRA",
+    "NJSC->ALBY",
+    "NJSC->BALT",
+    "NJSC->BOSN",
+    "NJSC->BOSS",
+    "NJSC->BUFF",
+    "NJSC->DCMD",
+    "NJSC->HRBG",
+    "NJSC->HRTF",
+    "NJSC->PORT"
+  ],
+  "offlineLanes": [
+    "CBSC->RICH"
+  ],
+  "useExistingLanes": true,
+  "note": "newLanes were applied as a run overlay on the 46-lane East Coast baseline. offlineLanes were turned off. BOSC->HASC and HASC->BOSC appear in the notebook route export but were not in this experiment overlay."
+}

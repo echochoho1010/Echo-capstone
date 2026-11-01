@@ -1,0 +1,6 @@
+key,value,unit,note
+sort_touch_cents,18,cents_per_package,BLS compensation / USPS packages per employee-hour
+crossdock_touch_cents,6,cents_per_package,Public basic pallet cross-dock midpoint / packages per standard loaded pallet
+min_dispatch_fill,0.60,fraction,Lower bound of public mixed dry-freight utilization band
+long_lane_min_fill,0.60,fraction,Same public floor at every distance
+early_min_fill,0.60,fraction,Additional same-slot trailer must reach public utilization floor

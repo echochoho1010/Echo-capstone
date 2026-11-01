@@ -1,0 +1,35 @@
+timezone,state,region,latitude,longitude,inbound_doors,outbound_doors,sort_opens_local,sort_closes_local,sort_hours,unload_minutes_min,unload_minutes_max,in_building_minutes_min,in_building_minutes_max,depart_when_trailer_at_least,hold_for_consolidation_hours,site_role,site_code,site_name,injects_packages
+America/New_York,MA,EAST,42.2679,-71.6176,14,18,6,22,16.0,4.0,8.0,40.0,64.0,0.1,12.0,Sort Center,BOSC,Boston Sort Center,False
+America/New_York,MA,EAST,42.3918,-71.0328,7,9,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,BOSN,Boston North,True
+America/New_York,MA,EAST,42.2038,-71.0022,7,9,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,BOSS,Boston South,True
+America/New_York,CT,EAST,41.7637,-72.6851,6,8,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,HRTF,Hartford,True
+America/New_York,NJ,EAST,40.5171,-74.3973,31,37,6,22,16.0,4.0,8.0,40.0,64.0,0.1,12.0,Sort Center,NJSC,New York New Jersey Sort Center,False
+America/New_York,NJ,EAST,40.7895,-74.0565,8,10,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,NRJY,North Jersey,True
+America/New_York,NY,EAST,40.6501,-73.9496,9,11,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,BKLY,Brooklyn,True
+America/New_York,NY,EAST,40.6915,-73.8057,10,12,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,QUEE,Queens,True
+America/New_York,NY,EAST,40.9304,-73.8979,8,10,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,BRWX,Bronx / Westchester,True
+America/New_York,NY,EAST,40.7934,-73.4151,7,9,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,LNIS,Long Island,True
+America/New_York,NJ,EAST,40.3162,-74.5138,6,8,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,CNJY,Central NJ,True
+America/New_York,PA,EAST,39.9524,-75.1636,10,12,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,PHLA,Philadelphia,True
+America/New_York,PA,EAST,40.6084,-75.4902,7,9,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,LEHI,Lehigh Valley,True
+America/New_York,MD,EAST,39.2904,-76.6122,8,10,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,BALT,Baltimore,True
+America/New_York,MD,EAST,38.934,-76.8966,9,11,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,DCMD,DC / Maryland,True
+America/New_York,VA,EAST,37.5538,-77.4603,7,9,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,RICH,Richmond,True
+America/New_York,NC,EAST,35.4141,-80.6162,18,22,6,22,16.0,4.0,8.0,40.0,64.0,0.1,12.0,Sort Center,CLTC,Charlotte Sort Center,False
+America/New_York,NC,EAST,35.2271,-80.8431,10,12,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,CHAR,Charlotte,True
+America/New_York,NC,EAST,36.0726,-79.792,6,8,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,GSBO,Greensboro,True
+America/New_York,NC,EAST,35.8235,-78.8256,7,9,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,RDUH,Raleigh / Durham,True
+America/New_York,GA,EAST,33.6115,-84.3745,22,26,6,22,16.0,4.0,8.0,40.0,64.0,0.1,12.0,Sort Center,ATLS,Atlanta Sort Center,False
+America/New_York,GA,EAST,33.6795,-84.4394,9,11,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,ATSO,Atlanta South / Central,True
+America/New_York,GA,EAST,33.9412,-84.2135,8,10,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,ATNO,Atlanta North,True
+America/New_York,PA,EAST,40.2012,-77.1889,25,31,6,22,16.0,4.0,8.0,40.0,64.0,0.1,12.0,Sort Center,HASC,Harrisburg Sort Center,False
+America/New_York,PA,EAST,40.2737,-76.8844,6,8,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,HRBG,Harrisburg,True
+America/New_York,PA,EAST,40.4406,-79.9959,7,9,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,PITT,Pittsburgh Metro,True
+America/New_York,OH,EAST,39.8553,-82.8838,22,26,6,22,16.0,4.0,8.0,40.0,64.0,0.1,12.0,Sort Center,CBSC,Columbus Sort Center,False
+America/New_York,OH,EAST,39.9612,-83.0000,7,9,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,COLS,Columbus,True
+America/New_York,OH,EAST,41.4084,-81.8200,7,9,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,CLEV,Cleveland,True
+America/New_York,OH,EAST,39.2681,-84.4130,6,8,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,CINC,Cincinnati,True
+America/New_York,NY,EAST,43.0481,-76.1474,5,7,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,SYRA,Syracuse,True
+America/New_York,NY,EAST,42.7176,-73.8320,5,7,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,ALBY,Albany,True
+America/New_York,NY,EAST,42.9034,-78.7548,5,7,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,BUFF,Buffalo,True
+America/New_York,ME,EAST,43.6415,-70.3260,5,7,10,22,12.0,4.0,8.0,48.0,72.0,0.1,12.0,Delivery Station,PORT,Portland,True
