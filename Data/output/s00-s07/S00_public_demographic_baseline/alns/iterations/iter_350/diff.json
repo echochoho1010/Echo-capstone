@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.CLTC->CHAR.enabled": false,
+  "routes.od_paths.BOSC->PHLA": [
+    "BOSC",
+    "PHLA"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "routing_drops_total": 0,
+  "drops_by_reason": {},
+  "drops_by_facility": {},
+  "capacity_exceptions_by_facility": {},
+  "capacity_exceptions_total": 0,
+  "packages_pending_at_origin": 3024,
+  "bundle_warnings": []
+}

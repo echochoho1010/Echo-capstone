@@ -1,0 +1,28 @@
+{
+  "routes.od_paths.HASC->PHLA": [
+    "HASC",
+    "PHLA"
+  ],
+  "routes.od_paths.NJSC->DCMD": [
+    "NJSC",
+    "DCMD"
+  ],
+  "routes.od_paths.HASC->QUEE": [
+    "HASC",
+    "QUEE"
+  ],
+  "routes.od_paths.BOSC->PHLA": [
+    "BOSC",
+    "PHLA"
+  ],
+  "routes.lanes.CBSC->RICH.enabled": true,
+  "routes.lanes.CLTC->ATLS.enabled": true,
+  "routes.lanes.CLTC->RICH.enabled": true,
+  "routes.lanes.CBSC->CLTC.enabled": true,
+  "routes.lanes.ATLS->CBSC.enabled": true,
+  "policy.lane_overrides.CBSC->RICH.enabled": false,
+  "policy.lane_overrides.CLTC->ATLS.enabled": false,
+  "policy.lane_overrides.CBSC->CLTC.enabled": false,
+  "policy.lane_overrides.CLTC->RICH.enabled": false,
+  "policy.lane_overrides.ATLS->CBSC.enabled": false
+}

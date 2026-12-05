@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.NJSC->LNIS.enabled": false,
+  "routes.od_paths.CBSC->DCMD": [
+    "CBSC",
+    "DCMD"
+  ]
+}

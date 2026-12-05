@@ -1,0 +1,13 @@
+{
+  "routing_drops_total": 7060,
+  "drops_by_reason": {
+    "serving_hub_final_leg_missing": 7060
+  },
+  "drops_by_facility": {
+    "NJSC": 7060
+  },
+  "capacity_exceptions_by_facility": {},
+  "capacity_exceptions_total": 0,
+  "packages_pending_at_origin": 37811,
+  "bundle_warnings": []
+}

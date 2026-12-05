@@ -1,0 +1,4 @@
+origin,destination,enabled
+CBSC,RICH,False
+CLTC,ATLS,False
+HASC,CLTC,False

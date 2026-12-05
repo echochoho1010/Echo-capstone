@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.NJSC->BOSC.enabled": false,
+  "routes.od_paths.CLTC->DCMD": [
+    "CLTC",
+    "DCMD"
+  ]
+}

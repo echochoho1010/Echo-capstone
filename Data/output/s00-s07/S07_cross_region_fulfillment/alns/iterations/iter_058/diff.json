@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.CLTC->CBSC.enabled": false,
+  "routes.od_paths.ATLS->PHLA": [
+    "ATLS",
+    "PHLA"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.NJSC->LEHI.enabled": false,
+  "routes.od_paths.BOSC->PHLA": [
+    "BOSC",
+    "PHLA"
+  ]
+}

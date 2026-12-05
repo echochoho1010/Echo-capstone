@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.HASC->DCMD.enabled": false,
+  "routes.od_paths.NJSC->BALT": [
+    "NJSC",
+    "BALT"
+  ]
+}

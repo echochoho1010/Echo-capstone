@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.CLTC->RDUH.enabled": false,
+  "routes.od_paths.NJSC->BALT": [
+    "NJSC",
+    "BALT"
+  ]
+}

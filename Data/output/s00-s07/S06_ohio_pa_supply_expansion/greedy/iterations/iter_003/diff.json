@@ -1,0 +1,74 @@
+{
+  "routes.od_paths.HASC->PHLA": [
+    "HASC",
+    "PHLA"
+  ],
+  "routes.od_paths.CBSC->PHLA": [
+    "CBSC",
+    "PHLA"
+  ],
+  "routes.od_paths.NJSC->DCMD": [
+    "NJSC",
+    "DCMD"
+  ],
+  "routes.od_paths.CBSC->DCMD": [
+    "CBSC",
+    "DCMD"
+  ],
+  "routes.od_paths.BOSC->PHLA": [
+    "BOSC",
+    "PHLA"
+  ],
+  "routes.od_paths.CBSC->PITT": [
+    "CBSC",
+    "PITT"
+  ],
+  "routes.od_paths.QUEE->BKLY": [
+    "QUEE",
+    "BKLY"
+  ],
+  "routes.od_paths.HASC->QUEE": [
+    "HASC",
+    "QUEE"
+  ],
+  "routes.od_paths.HASC->BKLY": [
+    "HASC",
+    "BKLY"
+  ],
+  "routes.od_paths.BOSC->QUEE": [
+    "BOSC",
+    "QUEE"
+  ],
+  "routes.od_paths.QUEE->LNIS": [
+    "QUEE",
+    "LNIS"
+  ],
+  "routes.od_paths.QUEE->BRWX": [
+    "QUEE",
+    "BRWX"
+  ],
+  "routes.od_paths.QUEE->PHLA": [
+    "QUEE",
+    "PHLA"
+  ],
+  "routes.od_paths.HASC->BRWX": [
+    "HASC",
+    "BRWX"
+  ],
+  "routes.od_paths.BOSC->BKLY": [
+    "BOSC",
+    "BKLY"
+  ],
+  "routes.od_paths.HASC->LNIS": [
+    "HASC",
+    "LNIS"
+  ],
+  "routes.od_paths.CBSC->QUEE": [
+    "CBSC",
+    "QUEE"
+  ],
+  "routes.od_paths.BOSC->LNIS": [
+    "BOSC",
+    "LNIS"
+  ]
+}

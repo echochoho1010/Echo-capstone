@@ -1,0 +1,13 @@
+{
+  "totalCost": 1200994.56,
+  "averageCostPerUnit": 0.6692746167117681,
+  "onTimeDeliveryRate": 0.925416501344128,
+  "fulfillmentRate": 0.925416501344128,
+  "ordersFulfilled": 1794472,
+  "ordersProcessed": 1794472,
+  "totalTrailersDeparted": 770,
+  "totalTouchCost": 864973.58,
+  "totalTrailerCost": 336020.98,
+  "meanTargetFillPct": 71.22985566157979,
+  "avgTransitTime": 46.59950085596209
+}

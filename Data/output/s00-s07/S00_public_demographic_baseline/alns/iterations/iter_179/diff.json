@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.BOSC->PORT.enabled": false,
+  "routes.od_paths.HASC->PHLA": [
+    "HASC",
+    "PHLA"
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "bundle_hash": "f1b401e84a1b52ebe9e03f735e222425c5f2dda096e075da63003c8dc71d6e38",
+  "seed": 42,
+  "start_date": "2026-04-28",
+  "warmup_days": 6,
+  "measured_days": 14,
+  "cooldown_days": 10,
+  "measured_window_start_ts": "2026-05-04T00:00:00Z",
+  "measured_window_end_ts": "2026-05-18T00:00:00Z",
+  "sim_end_ts": "2026-05-28T00:00:00Z",
+  "packages_total": 2648280,
+  "packages_measured": 1854257,
+  "delivered": 2616378,
+  "delivered_measured": 1830431,
+  "on_time_measured": 1819501,
+  "fulfillment_pct": 98.1256104196991,
+  "trailers_scheduled": 1261,
+  "trailers_overflow": 0,
+  "trailers_adhoc": 0,
+  "trailers_sweeper": 94,
+  "trailers_dispatched": 1355,
+  "trailers_per_day": 96.78571428571429,
+  "adhoc_rate": 0.0,
+  "cancel_rate": 0.02663786897048236,
+  "slots_dispatched": 1986,
+  "slots_cancelled": 433,
+  "slots_lapsed": 2921,
+  "holds_total": 1603,
+  "total_cost_cents": 181086729,
+  "total_cost_usd": 1810867.29,
+  "cost_by_category_cents": {
+    "crossdock": 1253190,
+    "linehaul_cancel": 9742500,
+    "linehaul_scheduled": 102210917,
+    "sort_touch": 67880122
+  },
+  "linehaul_cost_cents": 111953417,
+  "touch_cost_cents": 69133312,
+  "linehaul_cost_per_day_usd": 51109.92,
+  "touch_cost_per_day_usd": 34235.37714285714,
+  "package_legs_measured": 2137244,
+  "touches_per_pkg": 1.0751648773605815,
+  "cpp_leg_cents": 32.42115266202642,
+  "cpp_linehaul_cents": 37.36909932118363,
+  "cpp_middle_mile_cents": 63.217473090299784,
+  "cpp_leg_usd": 0.3242115266202642,
+  "cpp_linehaul_usd": 0.37369099321183635,
+  "cpp_middle_mile_usd": 0.6321747309029978,
+  "total_miles_measured": 394355347.1,
+  "avg_transit_hours": 25.327215284269116,
+  "bypass_pct": 6.861866161865088,
+  "fill_mean_target": 0.6059094516121364,
+  "ob_dock_util_mean": 1.0055524225564723,
+  "ob_dock_util_peak": 21.62162162162162,
+  "ob_door_util_mean": 0.19027711427493132,
+  "ob_door_util_peak": 43.24324324324324,
+  "ob_load_queue_peak": 0,
+  "ob_load_queue_mean": 0.0,
+  "routing_drops": 0,
+  "side_lane_flags": 0,
+  "sort_pressure_peak": 2446.0,
+  "sort_pressure_mean": 57.41115609536662,
+  "yard_depth_peak": 0,
+  "yard_depth_mean": 0.0,
+  "slot_lapse_rate": 0.547003745318352,
+  "material_lanes": [
+    {
+      "lane": "CLTC->HASC",
+      "cost_cents": 2868528,
+      "cost_usd": 28685.28,
+      "pkgs": 69340,
+      "trailers": 26,
+      "cost_share": 0.025622514049749818
+    },
+    {
+      "lane": "ATLS->CBSC",
+      "cost_cents": 2678718,
+      "cost_usd": 26787.18,
+      "pkgs": 26020,
+      "trailers": 21,
+      "cost_share": 0.023927076741212822
+    },
+    {
+      "lane": "HASC->CLTC",
+      "cost_cents": 2537544,
+      "cost_usd": 25375.44,
+      "pkgs": 18320,
+      "trailers": 23,
+      "cost_share": 0.02266607012093253
+    },
+    {
+      "lane": "CLTC->CBSC",
+      "cost_cents": 2114684,
+      "cost_usd": 21146.84,
+      "pkgs": 11980,
+      "trailers": 22,
+      "cost_share": 0.018888963433782463
+    },
+    {
+      "lane": "CBSC->RICH",
+      "cost_cents": 2029755,
+      "cost_usd": 20297.55,
+      "pkgs": 3780,
+      "trailers": 21,
+      "cost_share": 0.018130353270056954
+    },
+    {
+      "lane": "CBSC->CLTC",
+      "cost_cents": 2018562,
+      "cost_usd": 20185.62,
+      "pkgs": 20680,
+      "trailers": 21,
+      "cost_share": 0.01803037418679235
+    },
+    {
+      "lane": "NJSC->ATSO",
+      "cost_cents": 1961260,
+      "cost_usd": 19612.6,
+      "pkgs": 13974,
+      "trailers": 10,
+      "cost_share": 0.017518536303362673
+    },
+    {
+      "lane": "ATLS->DCMD",
+      "cost_cents": 1949414,
+      "cost_usd": 19494.14,
+      "pkgs": 19261,
+      "trailers": 13,
+      "cost_share": 0.017412724436986143
+    },
+    {
+      "lane": "NJSC->ATNO",
+      "cost_cents": 1908430,
+      "cost_usd": 19084.3,
+      "pkgs": 13655,
+      "trailers": 10,
+      "cost_share": 0.01704664360534882
+    },
+    {
+      "lane": "CBSC->BRWX",
+      "cost_cents": 1845948,
+      "cost_usd": 18459.48,
+      "pkgs": 20378,
+      "trailers": 14,
+      "cost_share": 0.016488536477631585
+    },
+    {
+      "lane": "CBSC->HASC",
+      "cost_cents": 1843233,
+      "cost_usd": 18432.33,
+      "pkgs": 30180,
+      "trailers": 21,
+      "cost_share": 0.016464285319670056
+    },
+    {
+      "lane": "HASC->CBSC",
+      "cost_cents": 1843233,
+      "cost_usd": 18432.33,
+      "pkgs": 11900,
+      "trailers": 21,
+      "cost_share": 0.016464285319670056
+    },
+    {
+      "lane": "CBSC->DCMD",
+      "cost_cents": 1779820,
+      "cost_usd": 17798.2,
+      "pkgs": 25439,
+      "trailers": 20,
+      "cost_share": 0.01589786223318222
+    },
+    {
+      "lane": "CBSC->BOSN",
+      "cost_cents": 1752780,
+      "cost_usd": 17527.8,
+      "pkgs": 11796,
+      "trailers": 10,
+      "cost_share": 0.01565633320508654
+    },
+    {
+      "lane": "BOSC->DCMD",
+      "cost_cents": 1742820,
+      "cost_usd": 17428.2,
+      "pkgs": 34737,
+      "trailers": 20,
+      "cost_share": 0.015567367631128221
+    },
+    {
+      "lane": "CBSC->QUEE",
+      "cost_cents": 1718287,
+      "cost_usd": 17182.87,
+      "pkgs": 15253,
+      "trailers": 13,
+      "cost_share": 0.015348231845393339
+    },
+    {
+      "lane": "CBSC->BKLY",
+      "cost_cents": 1694016,
+      "cost_usd": 16940.16,
+      "pkgs": 15186,
+      "trailers": 13,
+      "cost_share": 0.01513143631873246
+    },
+    {
+      "lane": "ATLS->BKLY",
+      "cost_cents": 1679992,
+      "cost_usd": 16799.92,
+      "pkgs": 10323,
+      "trailers": 8,
+      "cost_share": 0.015006169932267454
+    },
+    {
+      "lane": "ATLS->QUEE",
+      "cost_cents": 1676241,
+      "cost_usd": 16762.41,
+      "pkgs": 10156,
+      "trailers": 9,
+      "cost_share": 0.014972664925448412
+    },
+    {
+      "lane": "CLTC->PHLA",
+      "cost_cents": 1585671,
+      "cost_usd": 15856.71,
+      "pkgs": 15868,
+      "trailers": 13,
+      "cost_share": 0.014163667733339484
+    }
+  ],
+  "material_lanes_total": 113,
+  "estimated_rate_exposure": {
+    "estimated_lanes": 113,
+    "total_active_lanes": 113,
+    "estimated_cost_cents": 111953417,
+    "total_lane_cost_cents": 111953417,
+    "estimated_cost_share": 1.0
+  },
+  "in_flight_at_end": {
+    "count": 31902,
+    "by_status": {
+      "at_facility": 10590,
+      "at_origin": 21312
+    }
+  }
+}

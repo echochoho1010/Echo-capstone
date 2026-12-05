@@ -1,0 +1,4 @@
+origin,destination,enabled
+BOSC,PORT,False
+CBSC,RICH,False
+CLTC,RICH,False

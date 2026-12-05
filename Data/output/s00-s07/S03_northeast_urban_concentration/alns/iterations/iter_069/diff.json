@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.CLTC->HASC.enabled": false,
+  "routes.od_paths.NJSC->BOSN": [
+    "NJSC",
+    "BOSN"
+  ]
+}

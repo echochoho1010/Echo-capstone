@@ -1,0 +1,20 @@
+{
+  "routes.od_paths.BOSC->BKLY": [
+    "BOSC",
+    "BKLY"
+  ],
+  "routes.od_paths.NJSC->BOSN": [
+    "NJSC",
+    "BOSN"
+  ],
+  "routes.od_paths.NJSC->DCMD": [
+    "NJSC",
+    "DCMD"
+  ],
+  "routes.lanes.CLTC->CBSC.enabled": true,
+  "routes.lanes.CLTC->RICH.enabled": true,
+  "policy.lane_overrides.CBSC->ATLS.enabled": false,
+  "policy.lane_overrides.CLTC->RICH.enabled": false,
+  "policy.lane_overrides.CLTC->CBSC.enabled": false,
+  "policy.lane_overrides.ATLS->CBSC.enabled": false
+}

@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.BOSC->BOSN.enabled": false,
+  "routes.od_paths.ATLS->PHLA": [
+    "ATLS",
+    "PHLA"
+  ]
+}

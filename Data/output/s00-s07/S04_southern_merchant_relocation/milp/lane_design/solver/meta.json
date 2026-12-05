@@ -1,0 +1,39 @@
+{
+  "scenario": "S04",
+  "slug": "S04_southern_merchant_relocation",
+  "notebook": "codebook/v1_lane_design.ipynb",
+  "network": "East Coast Pro",
+  "plan_fill_frac": 0.65,
+  "hard_fill_frac": 0.8,
+  "water_cube_cuft": 4060.0,
+  "plan_cube_cuft": 2639.0,
+  "hard_cube_cuft": 3248.0,
+  "packages_at_fill_target": 6870,
+  "packages_at_hard_cap": 8456,
+  "od_rows": 222,
+  "daily_packages": 133528,
+  "lane_status": {
+    "kept": 45,
+    "added": 35,
+    "dropped": 1
+  },
+  "design": {
+    "design": "V1 lane design",
+    "demand": 133528,
+    "delivered by T": 15113,
+    "in flight at T": 118415,
+    "OTD": "7.5%",
+    "trailers": 78,
+    "mean fill (plan)": "38%",
+    "dock dwell (h)": 317.0,
+    "through pkgs": 0,
+    "truck $": 42807,
+    "sort+xdock $": 34965,
+    "total $": 77771,
+    "max door wait": 0,
+    "max sort backlog": 0,
+    "open lanes": 80,
+    "MILP expects delivered": 97707,
+    "MILP expects $": 150587
+  }
+}

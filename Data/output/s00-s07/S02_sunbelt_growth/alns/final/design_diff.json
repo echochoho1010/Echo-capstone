@@ -1,0 +1,4 @@
+{
+  "policy.lane_overrides.CBSC->RICH.enabled": false,
+  "policy.lane_overrides.CLTC->RICH.enabled": false
+}

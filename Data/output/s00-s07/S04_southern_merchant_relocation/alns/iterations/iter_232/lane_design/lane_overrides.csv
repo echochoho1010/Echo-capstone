@@ -1,0 +1,7 @@
+origin,destination,enabled
+ATLS,CBSC,False
+ATLS,DCMD,False
+CBSC,ATLS,False
+CBSC,RICH,False
+CLTC,CBSC,False
+NJSC,SYRA,False

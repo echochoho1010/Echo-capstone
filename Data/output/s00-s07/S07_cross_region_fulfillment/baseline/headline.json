@@ -1,0 +1,23 @@
+{
+  "totalCost": 1290158.23,
+  "averageCostPerUnit": 0.7248776315028017,
+  "onTimeDeliveryRate": 0.9134360660490418,
+  "fulfillmentRate": 0.9134360660490418,
+  "ordersFulfilled": 1779829,
+  "ordersProcessed": 1779829,
+  "totalTrailersDeparted": 802,
+  "totalTouchCost": 928732.26,
+  "totalTrailerCost": 361425.97,
+  "meanTargetFillPct": 72.48432244511869,
+  "avgTransitTime": 50.0934536407711,
+  "packages_measured": 1779829,
+  "on_time_measured": 1625760,
+  "delivered_measured": 1779829,
+  "fulfillment_pct": 91.34360660490418,
+  "total_cost_usd": 1884973.28,
+  "trailers_dispatched": 802,
+  "trailers_per_day": 57.285714285714285,
+  "adhoc_rate": 0.0,
+  "measured_days": 14,
+  "on_time_rate_measured": 0.9134360660490418
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "milp",
+  "session_id": "experiment_1795965955_xnm45g",
+  "name": "S06 milp lane",
+  "connected_lanes": 36,
+  "offline_lanes": 0,
+  "result_files": [
+    "data_quality.json",
+    "engine_summary.json",
+    "lane_summary.parquet",
+    "network_summary.json",
+    "facility_dwell.parquet",
+    "path_summary.parquet",
+    "facility_timeseries.parquet",
+    "window_summaries.jsonl",
+    "origin_summary.parquet",
+    "od_leg_summary.parquet",
+    "trailers.parquet"
+  ],
+  "physical_lanes": 82
+}

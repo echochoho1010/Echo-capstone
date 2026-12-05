@@ -1,0 +1,39 @@
+{
+  "scenario": "S07",
+  "slug": "S07_cross_region_fulfillment",
+  "notebook": "codebook/v1_lane_design.ipynb",
+  "network": "East Coast Pro",
+  "plan_fill_frac": 0.65,
+  "hard_fill_frac": 0.8,
+  "water_cube_cuft": 4060.0,
+  "plan_cube_cuft": 2639.0,
+  "hard_cube_cuft": 3248.0,
+  "packages_at_fill_target": 6870,
+  "packages_at_hard_cap": 8456,
+  "od_rows": 222,
+  "daily_packages": 127100,
+  "lane_status": {
+    "kept": 43,
+    "added": 24,
+    "dropped": 3
+  },
+  "design": {
+    "design": "V1 lane design",
+    "demand": 127100,
+    "delivered by T": 19343,
+    "in flight at T": 107757,
+    "OTD": "13.5%",
+    "trailers": 59,
+    "mean fill (plan)": "47%",
+    "dock dwell (h)": 170.0,
+    "through pkgs": 0,
+    "truck $": 32630,
+    "sort+xdock $": 32989,
+    "total $": 65619,
+    "max door wait": 0,
+    "max sort backlog": 0,
+    "open lanes": 67,
+    "MILP expects delivered": 127089,
+    "MILP expects $": 126321
+  }
+}

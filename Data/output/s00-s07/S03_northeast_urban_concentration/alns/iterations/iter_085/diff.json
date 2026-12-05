@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.ATLS->ATSO.enabled": false,
+  "routes.od_paths.BOSC->BKLY": [
+    "BOSC",
+    "BKLY"
+  ]
+}

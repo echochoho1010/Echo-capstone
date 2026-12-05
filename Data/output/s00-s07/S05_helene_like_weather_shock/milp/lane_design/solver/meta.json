@@ -1,0 +1,39 @@
+{
+  "scenario": "S05",
+  "slug": "S05_helene_like_weather_shock",
+  "notebook": "codebook/v1_lane_design.ipynb",
+  "network": "East Coast Pro",
+  "plan_fill_frac": 0.65,
+  "hard_fill_frac": 0.8,
+  "water_cube_cuft": 4060.0,
+  "plan_cube_cuft": 2639.0,
+  "hard_cube_cuft": 3248.0,
+  "packages_at_fill_target": 6870,
+  "packages_at_hard_cap": 8456,
+  "od_rows": 222,
+  "daily_packages": 122741,
+  "lane_status": {
+    "kept": 43,
+    "added": 13,
+    "dropped": 3
+  },
+  "design": {
+    "design": "V1 lane design",
+    "demand": 122741,
+    "delivered by T": 41272,
+    "in flight at T": 81469,
+    "OTD": "20.3%",
+    "trailers": 61,
+    "mean fill (plan)": "51%",
+    "dock dwell (h)": 88.2,
+    "through pkgs": 0,
+    "truck $": 25217,
+    "sort+xdock $": 37097,
+    "total $": 62314,
+    "max door wait": 0,
+    "max sort backlog": 0,
+    "open lanes": 56,
+    "MILP expects delivered": 122397,
+    "MILP expects $": 102453
+  }
+}

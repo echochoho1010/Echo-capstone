@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.NJSC->BRWX.enabled": false,
+  "routes.od_paths.HASC->PHLA": [
+    "HASC",
+    "PHLA"
+  ]
+}

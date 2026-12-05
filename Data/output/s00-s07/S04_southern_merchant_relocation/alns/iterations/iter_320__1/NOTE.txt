@@ -1,0 +1,1 @@
+This evaluation was recorded with the same iteration number as a later one. The search overwrote iter_320 on disk, so the simulation files live with the last repeat. This folder keeps the lane-design diff and the scorecard.

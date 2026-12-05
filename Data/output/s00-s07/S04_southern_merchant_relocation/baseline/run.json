@@ -1,0 +1,20 @@
+{
+  "kind": "baseline",
+  "session_id": "experiment_1793416932_o148s6",
+  "name": "S04 southern merchant relocation",
+  "connected_lanes": 0,
+  "offline_lanes": 0,
+  "result_files": [
+    "data_quality.json",
+    "engine_summary.json",
+    "lane_summary.parquet",
+    "network_summary.json",
+    "facility_dwell.parquet",
+    "path_summary.parquet",
+    "facility_timeseries.parquet",
+    "window_summaries.jsonl",
+    "origin_summary.parquet",
+    "od_leg_summary.parquet",
+    "trailers.parquet"
+  ]
+}

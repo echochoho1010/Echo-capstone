@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.HASC->RICH.enabled": false,
+  "routes.od_paths.ATLS->DCMD": [
+    "ATLS",
+    "DCMD"
+  ]
+}

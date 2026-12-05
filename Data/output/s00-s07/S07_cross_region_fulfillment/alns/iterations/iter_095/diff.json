@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.CLTC->GSBO.enabled": false,
+  "routes.od_paths.NJSC->BALT": [
+    "NJSC",
+    "BALT"
+  ]
+}

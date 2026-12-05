@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.HASC->BUFF.enabled": false,
+  "routes.od_paths.NJSC->DCMD": [
+    "NJSC",
+    "DCMD"
+  ]
+}

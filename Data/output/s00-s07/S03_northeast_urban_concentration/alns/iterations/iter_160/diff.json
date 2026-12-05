@@ -1,0 +1,90 @@
+{
+  "policy.lane_overrides.ATLS->ATNO.enabled": false,
+  "routes.lanes.CLTC->RICH.enabled": true,
+  "routes.lanes.CLTC->RICH.slots": [
+    {
+      "dow": "Mon",
+      "cpt": "12:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Mon",
+      "cpt": "23:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Tue",
+      "cpt": "12:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Tue",
+      "cpt": "23:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Wed",
+      "cpt": "12:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Wed",
+      "cpt": "23:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Thu",
+      "cpt": "12:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Thu",
+      "cpt": "23:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Fri",
+      "cpt": "12:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Fri",
+      "cpt": "23:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Sat",
+      "cpt": "12:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Sat",
+      "cpt": "23:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Sun",
+      "cpt": "12:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    },
+    {
+      "dow": "Sun",
+      "cpt": "23:00",
+      "capacity_cube": 2772.0,
+      "cancellation_rate": 0.0
+    }
+  ]
+}

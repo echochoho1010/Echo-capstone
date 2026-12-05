@@ -1,0 +1,18 @@
+{
+  "routes.od_paths.NJSC->DCMD": [
+    "NJSC",
+    "DCMD"
+  ],
+  "routes.od_paths.BOSC->QUEE": [
+    "BOSC",
+    "QUEE"
+  ],
+  "routes.od_paths.NJSC->BOSN": [
+    "NJSC",
+    "BOSN"
+  ],
+  "routes.od_paths.BOSC->BKLY": [
+    "BOSC",
+    "BKLY"
+  ]
+}

@@ -1,0 +1,17 @@
+case,method,candidates,logged_iterations,logged_best_snapshots,design_without_log,log_without_design,unique_candidate_designs
+S00,Greedy,513,513,513,0,0,513
+S00,ALNS,421,421,421,0,0,211
+S01,Greedy,513,513,513,0,0,513
+S01,ALNS,406,406,406,0,0,171
+S02,Greedy,513,513,513,0,0,513
+S02,ALNS,421,421,421,0,0,212
+S03,Greedy,513,513,513,0,0,513
+S03,ALNS,406,406,406,0,0,147
+S04,Greedy,513,513,513,0,0,513
+S04,ALNS,346,346,346,0,0,190
+S05,Greedy,513,513,513,0,0,513
+S05,ALNS,386,386,386,0,0,116
+S06,Greedy,513,513,513,0,0,513
+S06,ALNS,396,396,396,0,0,138
+S07,Greedy,513,513,513,0,0,513
+S07,ALNS,411,411,411,0,0,230

@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.CBSC->HASC.enabled": false,
+  "routes.od_paths.HASC->BRWX": [
+    "HASC",
+    "BRWX"
+  ]
+}

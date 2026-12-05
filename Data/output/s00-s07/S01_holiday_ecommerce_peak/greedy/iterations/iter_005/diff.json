@@ -1,0 +1,22 @@
+{
+  "routes.od_paths.NJSC->DCMD": [
+    "NJSC",
+    "DCMD"
+  ],
+  "routes.od_paths.HASC->PHLA": [
+    "HASC",
+    "PHLA"
+  ],
+  "routes.od_paths.BOSC->PHLA": [
+    "BOSC",
+    "PHLA"
+  ],
+  "routes.od_paths.NJSC->BALT": [
+    "NJSC",
+    "BALT"
+  ],
+  "routes.od_paths.HASC->QUEE": [
+    "HASC",
+    "QUEE"
+  ]
+}

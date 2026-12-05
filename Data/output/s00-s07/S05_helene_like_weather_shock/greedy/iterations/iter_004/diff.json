@@ -1,0 +1,46 @@
+{
+  "routes.od_paths.NJSC->DCMD": [
+    "NJSC",
+    "DCMD"
+  ],
+  "routes.od_paths.HASC->PHLA": [
+    "HASC",
+    "PHLA"
+  ],
+  "routes.od_paths.BOSC->PHLA": [
+    "BOSC",
+    "PHLA"
+  ],
+  "routes.od_paths.NJSC->BALT": [
+    "NJSC",
+    "BALT"
+  ],
+  "routes.od_paths.NJSC->BOSN": [
+    "NJSC",
+    "BOSN"
+  ],
+  "routes.od_paths.BOSC->QUEE": [
+    "BOSC",
+    "QUEE"
+  ],
+  "routes.od_paths.BOSC->DCMD": [
+    "BOSC",
+    "DCMD"
+  ],
+  "routes.od_paths.CBSC->PHLA": [
+    "CBSC",
+    "PHLA"
+  ],
+  "routes.od_paths.NJSC->BOSS": [
+    "NJSC",
+    "BOSS"
+  ],
+  "routes.od_paths.BOSC->BKLY": [
+    "BOSC",
+    "BKLY"
+  ],
+  "routes.od_paths.ATLS->PHLA": [
+    "ATLS",
+    "PHLA"
+  ]
+}

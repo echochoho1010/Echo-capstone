@@ -1,0 +1,7 @@
+{
+  "policy.lane_overrides.ATLS->CBSC.enabled": false,
+  "routes.od_paths.ATLS->DCMD": [
+    "ATLS",
+    "DCMD"
+  ]
+}
