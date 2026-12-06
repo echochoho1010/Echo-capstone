@@ -1,0 +1,15 @@
+case,method,n_stable_lanes,n_connected_components,n_local_groups,n_candidate_blocks,n_qualified_blocks
+S01,Greedy,128,1,16,4,4
+S01,ALNS,42,1,10,5,5
+S02,Greedy,148,1,19,3,3
+S02,ALNS,39,1,11,4,3
+S03,Greedy,108,1,15,4,4
+S03,ALNS,42,1,10,5,5
+S04,Greedy,144,1,24,2,2
+S04,ALNS,43,1,8,6,6
+S05,Greedy,125,1,19,3,3
+S05,ALNS,41,1,11,5,4
+S06,Greedy,109,1,19,3,3
+S06,ALNS,42,1,11,5,4
+S07,Greedy,133,1,19,3,3
+S07,ALNS,38,1,11,4,3
