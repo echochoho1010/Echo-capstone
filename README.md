@@ -141,6 +141,7 @@ Each arm is measured by the time and number of simulation calls needed to reach 
 │   └── data viz/
 │       ├── 01_search_history.ipynb               # performance, convergence, final lane sets (5.2 to 5.4)
 │       ├── 02_stable_lanes_and_subnetworks.ipynb # search dynamics, stable lanes and blocks (5.3, 5.5)
+│       ├── export/                               # rendered HTML of the two notebooks
 │       └── analysis_outputs/                     # CSV tables written by notebook 02
 └── Data/
     ├── pro_external.zip          # archive of the external network release
